@@ -1,6 +1,6 @@
 # pizzeriaweb
-progetto di gruppo a-b-c
-ogni sviluppatore deve aggiungere due portate nel proprio menù:
-- sviluppatore a: assegnato al menù pizze
-- sviluppatore b:assegnato al menù dolci
-- sviluppatore c: assegnato al menù bevande
+progetto di gruppo A-B-C
+ogni sviluppatore deve aggiungere due portate nel proprio menu':
+- sviluppatore a: assegnato al menu' pizze
+- sviluppatore b: assegnato al menu' dolci
+- sviluppatore c: assegnato al menu' bevande
